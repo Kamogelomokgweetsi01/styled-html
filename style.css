@@ -1,0 +1,76 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+
+h1 {
+    text-align: center;
+    text-decoration: line-through;
+
+}
+
+
+h3 {
+    color: green;
+
+    width: 20%;
+    text-decoration: overline;
+}
+
+#job_title {
+    color: rgb(0, 195, 255);
+    border: 1px dashed black;
+    
+}
+
+/* This is a comment */
+
+.box {
+
+    
+    width: 200px;
+    height: inherit;
+    border: 1px groove darkblue;
+    margin-top: 5px;
+    margin-left: 15px;
+    margin-right: 3%;
+    margin-bottom: 5%;
+    padding-top: 13%;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-bottom: 5%;
+    
+}
+
+.box_3{
+    border-style: solid;
+    border-color: brown;
+    border-width: 1px;
+    padding: 13% 10% 10% 10%;
+}
+
+.box table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+    background-color: white;
+    margin: 5px 3px 5px 3px;
+
+}
+
+.box h1 {
+    color: saddlebrown;
+}
+
+#par {
+    color: seagreen;
+}
+
+#hobbies {
+    text-transform: capitalize;
+}
+
+#hobbies ul li{
+    text-transform: uppercase;
+
+}
